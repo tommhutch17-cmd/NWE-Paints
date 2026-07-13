@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trade & Services | NWE Paints</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script src="config.js"></script><script defer src="app.js"></script></head>
+<body>
+<div class="topbar"><div class="container topbar-inner"><span>Free local delivery on qualifying orders</span><a href="tel:01745342342">Call 01745 342342</a></div></div>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">NWE</span><span class="brand-copy"><strong>PAINTS</strong><small>Trade • Home • Marine • Industry</small></span></a><button class="menu-btn" aria-label="Open navigation" aria-expanded="false">Menu</button><nav class="main-nav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a class="active" href="services.html">Trade & Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><a class="basket-link" href="shop.html">Shop now</a></div></header>
+<main>
+<section class="page-hero"><div class="container"><span class="eyebrow">More than a paint shop</span><h1>Support for trade, home and specialist projects.</h1><p>Colour matching, practical product guidance, local delivery and trade enquiries.</p></div></section>
+
+<section class="section" id="colour-match"><div class="container split">
+  <div><span class="eyebrow">Colour matching</span><h2>Match a colour from almost any chart.</h2><p class="lead">Tell the team what you are painting, the colour required and the finish you need. For the most accurate match, bring a physical sample into the Rhyl shop.</p><ul class="tick-list"><li>Interior and exterior finishes</li><li>Trade and specialist products</li><li>Advice on preparation and compatible primers</li></ul></div>
+  <form class="form-card supabase-form" data-table="colour_match_requests">
+    <h3>Colour match enquiry</h3>
+    <div class="form-grid"><label>Full name<input name="name" required></label><label>Phone<input name="phone" required></label></div>
+    <label>Email<input name="email" type="email" required></label>
+    <div class="form-grid"><label>Colour / reference<input name="colour_reference" placeholder="e.g. RAL 5014"></label><label>Product or surface<input name="surface" placeholder="e.g. bathroom wall"></label></div>
+    <label>Details<textarea name="message" rows="4" placeholder="Tell us about the project"></textarea></label>
+    <button class="btn btn-primary full" type="submit">Send enquiry</button><p class="form-status" role="status"></p>
+  </form>
+</div></section>
+
+<section class="section muted-section" id="trade"><div class="container split reverse">
+  <form class="form-card supabase-form" data-table="trade_applications">
+    <h3>Trade account enquiry</h3>
+    <div class="form-grid"><label>Contact name<input name="contact_name" required></label><label>Business name<input name="business_name" required></label></div>
+    <div class="form-grid"><label>Email<input name="email" type="email" required></label><label>Phone<input name="phone" required></label></div>
+    <label>Trade / business type<input name="business_type" placeholder="Decorator, contractor, marine..."></label>
+    <label>Message<textarea name="message" rows="4"></textarea></label>
+    <button class="btn btn-primary full" type="submit">Submit trade enquiry</button><p class="form-status" role="status"></p>
+  </form>
+  <div><span class="eyebrow">For professionals</span><h2>Trade support without the fuss.</h2><p class="lead">Ask about trade products, pricing, bulk orders, recurring requirements and delivery arrangements.</p><div class="benefit-list"><div><strong>Wide product choice</strong><span>Decorative, industrial, marine and specialist coatings.</span></div><div><strong>Technical guidance</strong><span>Help choosing the right system for the substrate and environment.</span></div><div><strong>Local service</strong><span>Collection from Rhyl and local delivery on qualifying orders.</span></div></div></div>
+</div></section>
+
+<section class="section" id="delivery"><div class="container"><div class="section-heading"><div><span class="eyebrow">Collection & delivery</span><h2>Get your order where it needs to go.</h2></div></div><div class="info-grid"><article><span>01</span><h3>Click and collect</h3><p>Order online and collect from 66–70 Ffordd Las, Rhyl.</p></article><article><span>02</span><h3>Local delivery</h3><p>Free local delivery may be available on qualifying orders.</p></article><article><span>03</span><h3>Courier service</h3><p>Ask the team about sending eligible products further afield.</p></article></div></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">NWE</span><span class="brand-copy"><strong>PAINTS</strong></span></a></div><div><h4>Contact</h4><a href="tel:01745342342">01745 342342</a></div><div><h4>Address</h4><span>66–70 Ffordd Las</span><span>Rhyl LL18 2EA</span></div><div><h4>Shop</h4><a href="shop.html">Browse catalogue</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> NWE Paints Ltd</span></div></footer>
+</body></html>
